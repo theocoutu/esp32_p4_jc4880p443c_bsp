@@ -210,7 +210,9 @@ lv_display_t *bsp_display_start_with_config(const bsp_display_cfg_t *cfg)
         .dpi_clk_src = MIPI_DSI_DPI_CLK_SRC_DEFAULT,
         .dpi_clock_freq_mhz = CONFIG_BSP_JC4880P443C_DPI_CLOCK_MHZ,
         .virtual_channel = 0,
-        .pixel_format = LCD_COLOR_PIXEL_FORMAT_RGB565,
+        //.pixel_format = LCD_COLOR_FORMAT_RGB565,
+        .in_color_format = LCD_COLOR_FORMAT_RGB565,
+        //.in_color_format = LCD_COLOR_FMT_RGB565,
         .num_fbs = CONFIG_BSP_JC4880P443C_NUM_FB,
         .video_timing = {
             .h_size = CONFIG_BSP_JC4880P443C_LCD_H_RES,
@@ -222,7 +224,7 @@ lv_display_t *bsp_display_start_with_config(const bsp_display_cfg_t *cfg)
             .vsync_back_porch = 8,
             .vsync_front_porch = 166,
         },
-        .flags = { .use_dma2d = true },
+        //.flags = { .use_dma2d = true },
     };
 
     st7701_vendor_config_t vendor_config = {
@@ -242,6 +244,7 @@ lv_display_t *bsp_display_start_with_config(const bsp_display_cfg_t *cfg)
     };
 
     ESP_ERROR_CHECK(esp_lcd_new_panel_st7701(io, &lcd_dev_config, &panel));
+    ESP_ERROR_CHECK(esp_lcd_dpi_panel_enable_dma2d(panel));
     ESP_ERROR_CHECK(esp_lcd_panel_reset(panel));
     ESP_ERROR_CHECK(esp_lcd_panel_init(panel));
     // Ensure panel display is turned on (some sequences rely on explicit ON)
