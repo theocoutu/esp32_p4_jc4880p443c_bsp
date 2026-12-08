@@ -211,8 +211,8 @@ lv_display_t *bsp_display_start_with_config(const bsp_display_cfg_t *cfg)
         .dpi_clock_freq_mhz = CONFIG_BSP_JC4880P443C_DPI_CLOCK_MHZ,
         .virtual_channel = 0,
         //.pixel_format = LCD_COLOR_FORMAT_RGB565,
-        .in_color_format = LCD_COLOR_FORMAT_RGB565,
-        //.in_color_format = LCD_COLOR_FMT_RGB565,
+        //.in_color_format = LV_COLOR_FORMAT_RGB565,
+        .in_color_format = LCD_COLOR_FMT_RGB565,
         .num_fbs = CONFIG_BSP_JC4880P443C_NUM_FB,
         .video_timing = {
             .h_size = CONFIG_BSP_JC4880P443C_LCD_H_RES,
