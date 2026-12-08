@@ -1,7 +1,7 @@
 version: "1.0.0"
-description: "ESP32-P4 JC4880P433C Board Support Package"
-url: "https://github.com/csvke/esp32_p4_jc4880p433c_bsp"
-documentation: "https://github.com/csvke/esp32_p4_jc4880p433c_bsp/blob/main/README.md"
+description: "ESP32-P4 JC4880P443C Board Support Package"
+url: "https://github.com/theocoutu/esp32_p4_jc4880p443c_bsp"
+documentation: "https://github.com/theocoutu/esp32_p4_jc4880p443c_bsp/blob/main/README.md"
 
 dependencies:
   idf: ">=6.1.1"                            # good
