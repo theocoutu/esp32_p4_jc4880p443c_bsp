@@ -6,7 +6,7 @@
 
 /**
  * @file bsp_display.c
- * @brief Display hardware abstraction for JC4880P433C board
+ * @brief Display hardware abstraction for JC4880p443C board
  * 
  * This module handles the ST7701 LCD controller via MIPI DSI interface,
  * backlight control, and LVGL integration. The display is a modular component

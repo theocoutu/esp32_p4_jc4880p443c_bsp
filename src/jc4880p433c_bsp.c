@@ -5,8 +5,8 @@
  */
 
 /**
- * @file jc4880p433c_bsp.c
- * @brief Board support package for JC4880P433C integrated components
+ * @file jc4880p443c_bsp.c
+ * @brief Board support package for JC4880p443C integrated components
  * 
  * This module handles board-level integrated/soldered components:
  * - SPIFFS flash storage
@@ -29,7 +29,7 @@
 #include "esp_spiffs.h"
 #include "bsp/esp-bsp.h"
 
-static const char *TAG = "JC4880P433C_BSP";
+static const char *TAG = "JC4880p443C_BSP";
 
 /**
  * @brief Mount SPIFFS flash storage

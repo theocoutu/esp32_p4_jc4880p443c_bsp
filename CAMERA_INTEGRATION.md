@@ -2,17 +2,17 @@
 
 ## Overview
 
-The JC4880P433C BSP provides camera hardware support (I2C bus, GPIO configuration) but **does not include camera sensor drivers**. Camera sensor drivers are maintained separately in the [esp-video-components](https://github.com/espressif/esp-video-components) repository.
+The JC4880p443c BSP provides camera hardware support (I2C bus, GPIO configuration) but **does not include camera sensor drivers**. Camera sensor drivers are maintained separately in the [esp-video-components](https://github.com/espressif/esp-video-components) repository.
 
 ## Architecture
 
 ```
 ┌─────────────────────────────────────┐
-│   Your Application/Phone Project   │
-│  (e.g., phone_p4_JC4880P433C)      │
+│   Your Application/Phone Project    │
+│   (e.g., phone_p4_JC4880p443c)      │
 └──────────────┬──────────────────────┘
                │
-               ├──> esp32_p4_jc4880p433c_bsp (this BSP)
+               ├──> esp32_p4_jc4880p443c_bsp (this BSP)
                │    └─> Provides: I2C bus init, GPIO config
                │    └─> Does NOT provide: Camera sensor drivers
                │
@@ -25,7 +25,7 @@ The JC4880P433C BSP provides camera hardware support (I2C bus, GPIO configuratio
 
 ## BSP Responsibilities
 
-The BSP (`esp32_p4_jc4880p433c_bsp`) provides:
+The BSP (`esp32_p4_jc4880p443c_bsp`) provides:
 
 1. **Hardware Configuration**
    - I2C pin definitions (GPIO7/8 shared with touch)

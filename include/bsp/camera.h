@@ -6,10 +6,10 @@
 
 /**
  * @file camera.h
- * @brief JC4880P433C Camera Hardware Support
+ * @brief JC4880P443C Camera Hardware Support
  * 
  * This file provides camera hardware initialization and configuration
- * for the JC4880P433C board. The BSP provides I2C bus and pin configuration
+ * for the JC4880P443C board. The BSP provides I2C bus and pin configuration
  * for camera sensors. Sensor-specific logic should be handled by the application.
  */
 
@@ -23,7 +23,7 @@ extern "C" {
 #endif
 
 /**
- * @brief Camera hardware configuration for JC4880P433C board
+ * @brief Camera hardware configuration for JC4880P443C board
  * 
  * @note I2C bus is shared with GT911 touch controller and managed by bsp_i2c.c
  */
@@ -33,7 +33,7 @@ typedef struct {
 } bsp_camera_config_t;
 
 /**
- * @brief Get default camera hardware configuration for JC4880P433C board
+ * @brief Get default camera hardware configuration for JC4880P443C board
  * 
  * @return Default camera hardware configuration structure
  */

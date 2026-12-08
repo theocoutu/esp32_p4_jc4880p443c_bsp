@@ -1,6 +1,6 @@
-# ESP32-P4 JC4880P433C Board Support Package
+# ESP32-P4 JC4880P443C Board Support Package
 
-Production-ready BSP for the JC4880P433C development board with ESP32-P4, featuring MIPI-DSI display and capacitive touch.
+Production-ready BSP for the JC4880P443C development board with ESP32-P4, featuring MIPI-DSI display and capacitive touch.
 
 ## 🔧 Hardware Specifications
 
@@ -33,14 +33,14 @@ Production-ready BSP for the JC4880P433C development board with ESP32-P4, featur
 Add to your project's `CMakeLists.txt`:
 ```cmake
 set(EXTRA_COMPONENT_DIRS 
-    "${CMAKE_CURRENT_LIST_DIR}/../esp32_p4_jc4880p433c_bsp"
+    "${CMAKE_CURRENT_LIST_DIR}/../esp32_p4_jc4880p443c_bsp"
 )
 ```
 
 Then clone this repository alongside your project:
 ```bash
 cd your_workspace
-git clone https://github.com/csvke/esp32_p4_jc4880p433c_bsp.git
+git clone https://github.com/csvke/esp32_p4_jc4880p443c_bsp.git
 ```
 
 ### Option 2: ESP Component Manager
@@ -48,9 +48,9 @@ git clone https://github.com/csvke/esp32_p4_jc4880p433c_bsp.git
 Add to your `idf_component.yml`:
 ```yaml
 dependencies:
-  csvke/esp32_p4_jc4880p433c_bsp:
+  csvke/esp32_p4_jc4880p443c_bsp:
     version: ">=1.0.0"
-    git: https://github.com/csvke/esp32_p4_jc4880p433c_bsp.git
+    git: https://github.com/csvke/esp32_p4_jc4880p443c_bsp.git
 ```
 
 ## 🏗️ Architecture
@@ -68,11 +68,11 @@ These components can be swapped by developers for alternative hardware:
 | **I2C Bus** | `bsp_i2c.c` | Shared I2C bus manager for touch and camera |
 
 ### Integrated Components (Soldered to Board)
-These components are part of the JC4880P433C board design:
+These components are part of the JC4880P443C board design:
 
 | Module | File | Description |
 |--------|------|-------------|
-| **Board BSP** | `jc4880p433c_bsp.c` | SPIFFS storage, SD card slot, audio codec, RS485 interface |
+| **Board BSP** | `jc4880p443c_bsp.c` | SPIFFS storage, SD card slot, audio codec, RS485 interface |
 
 This architecture allows developers to:
 - 🔄 Swap display panels without touching board-level code
@@ -237,7 +237,7 @@ esp_err_t bsp_sdcard_mount(void);
 
 ### Kconfig Options
 
-Access via `idf.py menuconfig` → `Component config` → `Board Support Package (JC4880P433C)`:
+Access via `idf.py menuconfig` → `Component config` → `Board Support Package (JC4880P443C)`:
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -267,13 +267,13 @@ Access via `idf.py menuconfig` → `Component config` → `Board Support Package
 
 ### BSP File Structure
 ```
-esp32_p4_jc4880p433c_bsp/
+esp32_p4_jc4880p443c_bsp/
 ├── src/
 │   ├── bsp_display.c       # Display hardware (ST7701S MIPI-DSI, backlight)
 │   ├── bsp_touch.c         # Touch controller (GT911 via I2C)
 │   ├── bsp_camera.c        # Camera sensor (OV02C10 via I2C)
 │   ├── bsp_i2c.c           # Shared I2C bus manager
-│   └── jc4880p433c_bsp.c   # Board integration (SPIFFS, SD, audio, RS485)
+│   └── jc4880p443c_bsp.c   # Board integration (SPIFFS, SD, audio, RS485)
 ├── include/bsp/
 │   ├── display.h           # Display API
 │   ├── touch.h             # Touch API
@@ -358,7 +358,7 @@ This project is licensed under the Apache License 2.0 - see the LICENSE file for
 
 ## 🔗 Related Projects
 
-- [phone_p4_JC4880P433C](https://github.com/csvke/phone_p4_JC4880P433C) - Brookesia phone UI demo project
+- [phone_p4_JC4880P443C](https://github.com/csvke/phone_p4_JC4880P443C) - Brookesia phone UI demo project
 - [ESP-Brookesia](https://github.com/espressif/esp-brookesia) - Phone UI framework
 
 ## 🤝 Contributing

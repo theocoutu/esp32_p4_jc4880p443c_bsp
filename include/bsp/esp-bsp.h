@@ -6,7 +6,7 @@
 
 /**
  * @file
- * @brief ESP BSP: JC4880P433C Board Support Package
+ * @brief ESP BSP: JC4880P443C Board Support Package
  */
 
 #pragma once
@@ -35,7 +35,7 @@ extern "C" {
  *  @brief BSP Board Name
  *  @{
  */
-#define BSP_BOARD_JC4880P433C
+#define BSP_BOARD_JC4880P443C
 /** @} */ // end of boardname
 
 /**************************************************************************************************
@@ -57,7 +57,7 @@ extern "C" {
 /** @} */ // end of capabilities
 
 /**************************************************************************************************
- *  JC4880P433C pinout
+ *  JC4880P443C pinout
  **************************************************************************************************/
 
 /** @defgroup g01_i2c I2C
@@ -108,7 +108,7 @@ extern "C" {
  * @brief Initialize shared I2C bus (for GT911 touch + camera sensors)
  * 
  * Initializes I2C bus shared between GT911 touch controller and camera sensors.
- * Physical pins: SCL=GPIO8, SDA=GPIO7 (per JC4880P433C board design)
+ * Physical pins: SCL=GPIO8, SDA=GPIO7 (per JC4880P443C board design)
  * 
  * @note Call this once before using either touch or camera functionality
  * @note Safe to call multiple times - will return ESP_OK if already initialized

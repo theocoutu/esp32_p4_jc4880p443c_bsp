@@ -15,7 +15,7 @@
 
 static const char *TAG = "bsp_camera";
 
-// Camera hardware pin configuration for JC4880P433C board
+// Camera hardware pin configuration for JC4880p443C board
 // NOTE: I2C bus (GPIO7/GPIO8) is shared with GT911 touch controller and managed by bsp_i2c.c
 #ifndef CONFIG_BSP_CAMERA_RESET_PIN
 #define CONFIG_BSP_CAMERA_RESET_PIN      -1  // No reset pin by default

@@ -13,7 +13,7 @@
 static const char *TAG = "bsp_i2c";
 
 /* 
- * Shared I2C bus configuration for JC4880P433C board
+ * Shared I2C bus configuration for JC4880p443C board
  * This I2C bus is shared between:
  * - GT911 touch controller (I2C address: 0x5D/0x14) 
  * - Camera sensors via SCCB interface (e.g., OV02C10 at 0x36)
@@ -44,7 +44,7 @@ esp_err_t bsp_i2c_init(void)
         .intr_priority = 0,
         .trans_queue_depth = 0,
         .flags = {
-            .enable_internal_pullup = 0,  // External pull-ups present on JC4880P433C
+            .enable_internal_pullup = 0,  // External pull-ups present on JC4880p443C
         },
     };
 
