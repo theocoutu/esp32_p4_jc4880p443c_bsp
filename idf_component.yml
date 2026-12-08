@@ -4,8 +4,8 @@ url: "https://github.com/csvke/esp32_p4_jc4880p433c_bsp"
 documentation: "https://github.com/csvke/esp32_p4_jc4880p433c_bsp/blob/main/README.md"
 
 dependencies:
-  idf: ">=6.1.1"
-  espressif/esp_lcd_st7701: "^2.0.3"
-  espressif/esp_lcd_touch: "^1.1.0"
-  espressif/esp_lcd_touch_gt911: "^1.1.0" 
-  espressif/esp_lvgl_port: "^2.0.0"
+  idf: ">=6.1.1"                            # good
+  espressif/esp_lcd_st7701: "^2.0.3"        # good
+  espressif/esp_lcd_touch: "^1.1.0"         # to update
+  espressif/esp_lcd_touch_gt911: "^1.1.0"   # to update
+  espressif/esp_lvgl_port: "^2.0.0"         # to update
