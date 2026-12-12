@@ -187,7 +187,7 @@ lv_display_t *bsp_display_start_with_config(const bsp_display_cfg_t *cfg)
     esp_lcd_dsi_bus_config_t bus_config = {
         .bus_id = 0,
         .num_data_lanes = 2,
-        .phy_clk_src = MIPI_DSI_PHY_CLK_SRC_DEFAULT,
+        .phy_clk_src = MIPI_DSI_PHY_PLLREF_CLK_SRC_DEFAULT,
         .lane_bit_rate_mbps = CONFIG_BSP_JC4880P443C_DSI_LANE_BITRATE,
     };
     // Ensure MIPI DPHY is powered before creating the bus
