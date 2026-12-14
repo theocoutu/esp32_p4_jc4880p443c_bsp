@@ -1,12 +1,12 @@
 # ESP32-P4 JC4880P443C Board Support Package
 
-Production-ready BSP for the JC4880P443C development board with ESP32-P4, featuring MIPI-DSI display and capacitive touch.
+Production-ready BSP for the JC4880P443C development board with ESP32-P4X, featuring MIPI-DSI display and capacitive touch.
 
 ## 🔧 Hardware Specifications
 
 | Component | Details |
 |-----------|---------|
-| **MCU** | ESP32-P4 RISC-V Dual-Core @ 360MHz |
+| **MCU** | ESP32-**P4X (P4 rev. 3.0+)**  RISC-V Dual-Core @ **400**MHz |
 | **Display** | 4.3" 480x800 ST7701S MIPI-DSI LCD |
 | **Touch** | GT911 I2C Capacitive Touch Controller |
 | **Camera** | OV02C10 2MP Camera Sensor (I2C control) |
@@ -40,7 +40,7 @@ set(EXTRA_COMPONENT_DIRS
 Then clone this repository alongside your project:
 ```bash
 cd your_workspace
-git clone https://github.com/csvke/esp32_p4_jc4880p443c_bsp.git
+git clone https://github.com/theocoutu/esp32_p4_jc4880p443c_bsp.git
 ```
 
 ### Option 2: ESP Component Manager
@@ -48,9 +48,9 @@ git clone https://github.com/csvke/esp32_p4_jc4880p443c_bsp.git
 Add to your `idf_component.yml`:
 ```yaml
 dependencies:
-  csvke/esp32_p4_jc4880p443c_bsp:
+  theocoutu/esp32_p4_jc4880p443c_bsp:
     version: ">=1.0.0"
-    git: https://github.com/csvke/esp32_p4_jc4880p443c_bsp.git
+    git: https://github.com/theocoutu/esp32_p4_jc4880p443c_bsp.git
 ```
 
 ## 🏗️ Architecture
